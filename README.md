@@ -77,6 +77,7 @@ Resources for long-term travelers, remote professionals, and digital nomads expl
 Practical advice on emergency contact numbers, tourist assistance, and local safety protocols.
 
 - [General Emergency Hotline (Police 113 / Fire 114 / Ambulance 115)](https://vietnam.travel/) - Direct national emergency dispatch numbers operational across all provinces.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language health directory covering 134,700+ Vietnam medical and BHYT facilities, seasonal disease guidance, and educational triage tools.
 
 ## Related Awesome Lists
 
